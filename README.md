@@ -37,6 +37,13 @@ and unlock the door.
 
 5. Open http://localhost:5050 in your browser and watch the agent play
 
+## Example Input
+
+The agent receives a goal in plain English in the agent.py file:
+GOAL = "Find the iron key and unlock the vault door"
+
+The full observation log from a successful run is in `example_output.txt`.
+
 ## Trying different goals
 
 Change the GOAL variable at the top of agent.py:
